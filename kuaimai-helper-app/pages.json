@@ -1,0 +1,55 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "商品查询"
+			}
+		},
+		{
+			"path": "pages/sku-outer-id-print/index",
+			"style": {
+				"navigationBarTitleText": "规格编码打印"
+			}
+		},
+		{
+			"path": "pages/log/log",
+			"style": {
+				"navigationBarTitleText": "日志"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#000",
+		"selectedColor": "#3399CC",
+		// "fontSize": "10px",
+		"borderStyle": "light",
+		"backgroundColor": "#fff",
+		"list": [{
+				"pagePath": "pages/index/index",
+				// "text": "商品查询",
+				"iconPath": "/static/icon-goods.png",
+				"selectedIconPath": "/static/selected-icon-goods.png"
+			},
+			{
+				"pagePath": "pages/sku-outer-id-print/index",
+				// "text": "规格编码打印",
+				"iconPath": "/static/icon-printer.png",
+				"selectedIconPath": "/static/selected-icon-printer.png"
+			},
+			{
+				"pagePath": "pages/log/log",
+				// "text": "日志",
+				"iconPath": "/static/icon-log.png",
+				"selectedIconPath": "/static/selected-icon-log.png"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "快麦辅助",
+		"navigationBarBackgroundColor": "#fff",
+		"backgroundColor": "#fff"
+	},
+	"uniIdRouter": {}
+}
